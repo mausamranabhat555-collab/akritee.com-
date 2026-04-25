@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Akriti ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        color: #fff;
+    }
+
+    .container {
+        max-width: 90%;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        animation: glow 2s infinite alternate;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        background: rgba(255,255,255,0.1);
+        padding: 15px;
+        border-radius: 15px;
+        backdrop-filter: blur(5px);
+    }
+
+    .heart {
+        position: absolute;
+        color: rgba(255,255,255,0.8);
+        animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+        0% { transform: translateY(100vh) scale(1); opacity: 1; }
+        100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #fff; }
+        to { text-shadow: 0 0 20px #ff4d6d; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>For Akriti ❤️</h1>
+    <p>
+        Akriti,  
+        sometimes it's hard to put feelings into words, but I’ll try my best…  
+        You are not just someone special, you are the calm in my chaos,  
+        the smile I look for in every moment, and the thought that stays with me even when everything else fades.  
+
+        Being around you feels easy, natural, and real — like everything just makes sense.  
+        I don’t need perfect words or big promises, I just want you to know that  
+        you truly mean a lot to me, more than I can explain.  
+
+        No matter where life goes, a part of my heart will always carry your name… Akriti ❤️
+    </p>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 20 + 10 + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
